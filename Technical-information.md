@@ -2,11 +2,14 @@ OS: iOS 
 
 Device: iPhone 
 
-Frameworks:   SpriteKit - SpriteKit provides a graphics rendering and animation infrastructure that a developer can use to animate arbitrary textured images, or sprites. It also provides basic sound playback support and physics simulation. SpriteKit is useful for developing 2D digital games because most of them are using bitmap images.  
+Frameworks (Unity3D):   
 
-We will use SKNode class (and it’s subclasses) for managing user interface, event handling and user input.  
+Dialogue System - editor extension with a visual node - based editor (visual scripting) to build interactive dialogues, dialogue UI’s, cutscenes, logs, character “barks”. Another important feature implemented is the Save/Load system.
 
-[Framework Reference](https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SpriteKitFramework_Ref)
+Easy 4 Touch - an asset useful for utilising touch-screen input controls in a digital game.
 
-[Class Reference]
-(https://developer.apple.com/library/ios/documentation/SpriteKit/Reference/SKNode_Ref/)
+Simple Waypoint system used for creating movement paths for game objects (e.g. Playable character, NPC’s, etc.)
+
+NGUI - Modular-based User Interface building system.
+
+Find Pro - editor extension for finding asset/missing references.
