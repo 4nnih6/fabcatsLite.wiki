@@ -5,5 +5,5 @@ Menu UI Example:
 3D-view UI example:
 
 Dialogue screen examples:
-![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01dialogCatS03.png)
-![Dialogues example2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01aDialogscreen.png)
+![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01dialogCatS04.png)
+![Dialogues example2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01eDialogscreen.png)
