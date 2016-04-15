@@ -1,0 +1,3 @@
+Over the past four weeks we have put work into developing the specifics of the user interface, so as to eventually implement it in our work-in-progress prototype. Here are some examples compiled by Anni, from assets and screenshots provided by Katrin and Julius. At the moment, the 3D-view is the most developed inside our game-engine.
+
+![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01MenuExample01.png)
