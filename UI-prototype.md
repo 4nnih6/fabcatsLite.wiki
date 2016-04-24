@@ -1,15 +1,15 @@
 ### User interface hi-fidelity prototype
 
-Over the past four weeks we have put work into developing the specifics of the user interface, so as to eventually implement it in our work-in-progress prototype. Here are some examples compiled by Anni, from assets and screenshots provided by Katrin and Julius. At the moment, the 3D-view is the most developed inside our game-engine.
+Over the past four weeks we have put work into developing the specifics of the user interface, so as to eventually implement it in our work-in-progress prototype. Here are some examples compiled by Anni, from assets and screenshots provided by Katrin and Julius. At the moment, the interface inside the 3D-view is the most developed inside the game-engine. We divided the interface according to [user tasks](https://fabcatsgame.wordpress.com/2016/04/15/hi-fidelity-ui-prototype1/).
 
-Menu UI Examples:
+1. Menu UI Examples:
 ![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Resources/Background/Background%20Start%20WITH%20options%201280%20x%20720.png)
 ![Menu Example 2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02MenuExample.png)
 
-3D-view UI example:<br>
+2. 3D-view UI example:<br>
 ![3D view User Interface Example](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/3dviewExample.png)
 
-Dialogue screen examples:
+3. Dialogue screen examples:
 ![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02dialogCatS.png)
 The dialogues choices from player as parents:
 ![Dialogues example 2: parents](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/ParentalChoices1b.png?raw=true)
