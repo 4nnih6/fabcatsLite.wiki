@@ -11,9 +11,11 @@ Menu UI Examples:
 
 Dialogue screen examples:
 ![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02dialogCatS.png)
-![Dialogues example2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02DialogscreenParentsE.png)
+The dialogues choices from player as parents:
+![Dialogues example 2: parents](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/ParentalChoices1b.png?raw=true)
+![Dialogues example 3: parents](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/ParentalChoices2c.png?raw=true)
 
-Mockups on mobile devices:
+Mock-ups on mobile devices:
 ![Dialogues Android mock-up](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/FabulousFamilyUI-android.png)
 (base image from here: http://www.droid-life.com/2012/03/14/new-study-suggests-consumers-want-a-larger-display-on-their-mobile-devices/)
 
