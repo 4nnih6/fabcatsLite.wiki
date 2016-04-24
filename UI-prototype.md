@@ -1,6 +1,7 @@
 ### User interface hi-fidelity prototype
 
-Over the past four weeks we have put work into developing the specifics of the user interface, so as to eventually implement it in our work-in-progress prototype. Here are some examples compiled by Anni, from assets and screenshots provided by Katrin and Julius. At the moment, the interface inside the 3D-view is the most developed inside the game-engine. We divided the interface according to [user tasks](https://fabcatsgame.wordpress.com/2016/04/15/hi-fidelity-ui-prototype1/).
+Over the past four weeks we have put work into developing the specifics of the user interface, so as to eventually implement it in our work-in-progress prototype. Here are some examples compiled by Anni, from assets and screenshots provided by Katrin and Julius. At the moment, the interface inside the 3D-view is the most developed inside the game-engine. 
+<br>We divided the interface according to [user tasks](https://fabcatsgame.wordpress.com/2016/04/15/hi-fidelity-ui-prototype1/).
 
 1. Menu UI Examples:
 ![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Resources/Background/Background%20Start%20WITH%20options%201280%20x%20720.png)
