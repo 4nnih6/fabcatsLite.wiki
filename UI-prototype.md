@@ -16,8 +16,8 @@ The dialogues choices from player as parents Cat Large1 and Cat Large2:
 ![Dialogues example 3: parents](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/ParentalChoices2c.png?raw=true)
 
 Mock-ups on mobile devices:
-![Dialogues L1 Android mock-up](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/D%20UI%20iPhone%20Cat%20L1.png?raw=true)
+![Dialogues L1 iphone mock-up](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/D%20UI%20iPhone%20Cat%20L1.png?raw=true)
 
-![Dialogues L2 Android mock-up](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/FabulousFamilyUI-iphone.png)
+![Dialogues L2 Android mock-up](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/E%20UI%20phone%20Cat%20L2.png?raw=true)
 (base image from here: http://www.droid-life.com/2012/03/14/new-study-suggests-consumers-want-a-larger-display-on-their-mobile-devices/)
 ***
