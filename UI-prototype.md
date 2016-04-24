@@ -3,16 +3,18 @@
 Over the past four weeks we have put work into developing the specifics of the user interface, so as to eventually implement it in our work-in-progress prototype. Here are some examples compiled by Anni, from assets and screenshots provided by Katrin and Julius. At the moment, the interface inside the 3D-view is the most developed inside the game-engine. 
 <br>We divided the interface according to [user tasks](https://fabcatsgame.wordpress.com/2016/04/15/hi-fidelity-ui-prototype1/).
 
-1. Menu UI Examples:
+1) Menu UI Examples:
 ![Menu Example 1](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/A%20Background%20Start%20WITH%20options%201280%20x%20720.png)
 
-2. 3D-view UI example:
+2) 3D-view UI example:
 Player can explore via Cat S character.
 
 ![3D view User Interface Example](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/3dviewExample.png)
 
-3. Dialogue screen examples:
--Dialogue Screen start with Cat Small character(here a non-playable character)
+3) Dialogue screen examples:
+
+Dialogue Screen starts with Cat Small character(now a non-playable character in the dialogue screen)
+
 ![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/UI-prototype-of-design-buttons-and-typography/C%2002dialogCatS.png)
 
 -the dialogues choices from player as parents Cat Large1 and Cat Large2.
