@@ -4,7 +4,7 @@ Over the past four weeks we have put work into developing the specifics of the u
 
 Menu UI Examples:
 ![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Resources/Background/Background%20Start%20WITH%20options%201280%20x%20720.png)
-![Menu Example 2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01MenuExample01.png)
+![Menu Example 2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02MenuExample.png)
 
 3D-view UI example:<br>
 ![3D view User Interface Example](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/3dviewExample.png)
