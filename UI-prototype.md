@@ -11,11 +11,12 @@ Over the past four weeks we have put work into developing the specifics of the u
 
 3. Dialogue screen examples, the dialogues choices from player as parents Cat Large1 and Cat Large2.
 Mock-ups on mobile devices:
-L1 dialogues
+
+-L1 dialogues
 ![Dialogues L1 iPhone mock-up](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/D%20UI%20iPhone%20Cat%20L1.png?raw=true)
 (base image from here: http://www.droid-life.com/2012/03/14/new-study-suggests-consumers-want-a-larger-display-on-their-mobile-devices/)
 
-L2 dialogues
+-L2 dialogues
 ![Dialogues L2 Android mock-up](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/E%20UI%20phone%20Cat%20L2.png?raw=true)
 (base image from here: http://www.droid-life.com/2012/03/14/new-study-suggests-consumers-want-a-larger-display-on-their-mobile-devices/)
 ***
