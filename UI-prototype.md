@@ -2,12 +2,15 @@
 
 Over the past four weeks we have put work into developing the specifics of the user interface, so as to eventually implement it in our work-in-progress prototype. Here are some examples compiled by Anni, from assets and screenshots provided by Katrin and Julius. At the moment, the 3D-view is the most developed inside our game-engine.
 
-Menu UI Example:
-![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01MenuExample01.png)
-3D-view UI example:
+Menu UI Examples:
+![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Resources/Background/Background%20Start%20WITH%20options%201280%20x%20720.png)
+![Menu Example 2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01MenuExample01.png)
+
+3D-view UI example:<br>
+![3D view User Interface Example](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/3dviewExample.png)
 
 Dialogue screen examples:
-![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/01dialogCatS06.png)
+![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02dialogCatS.png)
 ![Dialogues example2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02DialogscreenParentsE.png)
 
 Mockups on mobile devices:
