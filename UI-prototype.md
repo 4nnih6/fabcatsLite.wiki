@@ -4,8 +4,7 @@ Over the past four weeks we have put work into developing the specifics of the u
 <br>We divided the interface according to [user tasks](https://fabcatsgame.wordpress.com/2016/04/15/hi-fidelity-ui-prototype1/).
 
 1. Menu UI Examples:
-![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Resources/Background/Background%20Start%20WITH%20options%201280%20x%20720.png)
-![Menu Example 2](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02MenuExample.png)
+![Menu Example 1](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/A%20Background%20Start%20WITH%20options%201280%20x%20720.png)
 
 2. 3D-view UI example:<br>
 ![3D view User Interface Example](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/3dviewExample.png)
