@@ -12,14 +12,13 @@ Over the past four weeks we have put work into developing the specifics of the u
 
 3. Dialogue screen examples:
 ![Dialogues screen start](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/02dialogCatS.png)
-The dialogues choices from player as parents:
+The dialogues choices from player as parents Cat Large1 and Cat Large2:
 ![Dialogues example 2: parents](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/ParentalChoices1b.png?raw=true)
 ![Dialogues example 3: parents](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/ParentalChoices2c.png?raw=true)
 
 Mock-ups on mobile devices:
-![Dialogues Android mock-up](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/FabulousFamilyUI-android.png)
-(base image from here: http://www.droid-life.com/2012/03/14/new-study-suggests-consumers-want-a-larger-display-on-their-mobile-devices/)
+![Dialogues L1 Android mock-up](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/D%20UI%20iPhone%20Cat%20L1.png?raw=true)
 
-![Dialogues iPhone mock-up](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/FabulousFamilyUI-iphone.png)
-(base image from here: http://www.businessinsider.com/apple-ios-9-features-beta-siri-2015-7)
+![Dialogues L2 Android mock-up](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/FabulousFamilyUI-iphone.png)
+(base image from here: http://www.droid-life.com/2012/03/14/new-study-suggests-consumers-want-a-larger-display-on-their-mobile-devices/)
 ***
