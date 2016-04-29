@@ -4,7 +4,7 @@ Over the past four weeks we have put work into developing the specifics of the u
 <br>We divided the interface according to [user tasks](https://fabcatsgame.wordpress.com/2016/04/15/hi-fidelity-ui-prototype1/).
 
 1) Menu UI Example:
-![Menu Example 1](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/A%20FabCatBG.png?raw=true)
+![Menu Example 1](https://raw.githubusercontent.com/4nnih6/fabcatsLite/349c21f4df171940ae7a37f2546bb4906c96e17a/Protoype/Screen%20Shot%202016-04-29%20at%2018.26.24.png)
 
 2) 3D-view UI example:
 Player can explore via Cat S character.
