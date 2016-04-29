@@ -4,14 +4,14 @@ Over the past four weeks we have put work into developing the specifics of the u
 <br>We divided the interface according to [user tasks](https://fabcatsgame.wordpress.com/2016/04/15/hi-fidelity-ui-prototype1/).
 
 1) Menu UI Example:
-![Menu Example 1](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/A%20Background%20Start%20WITH%20options%201280%20x%20720.png)
+![Menu Example 1](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/A%20FabCatBG.png?raw=true)
 
 2) 3D-view UI example:
 Player can explore via Cat S character.
 
-![3D view User Interface Example](https://raw.githubusercontent.com/4nnih6/fabcatsLite/master/Protoype/3dviewExample.png)
+![3D view User Interface Example](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/B%203dViewFix.png?raw=true)
 In-game menu during the 3D-view:
-![Example of menu nside 3D-view](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/B%203dviewMenuExample.png?raw=true)
+![Example of menu inside 3D-view](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/B%203dviewMenuExample.png?raw=true)
 3) Dialogue screen examples:
 
 Dialogue Screen starts with Cat Small character(now a non-playable character in the dialogue screen)
