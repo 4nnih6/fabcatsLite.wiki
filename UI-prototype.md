@@ -11,7 +11,7 @@ Player can explore via Cat S character.
 
 ![3D view User Interface Example](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/B%203dViewFix.png?raw=true)
 In-game menu during the 3D-view:
-![Example of menu inside 3D-view](https://github.com/4nnih6/fabcatsLite/blob/master/Protoype/UI-prototype-of-design-buttons-and-typography/B%203dviewMenuExample.png?raw=true)
+![Example of menu inside 3D-view](https://raw.githubusercontent.com/4nnih6/fabcatsLite/349c21f4df171940ae7a37f2546bb4906c96e17a/Protoype/Screen%20Shot%202016-04-29%20at%2018.26.24.png)
 3) Dialogue screen examples:
 
 Dialogue Screen starts with Cat Small character(now a non-playable character in the dialogue screen)
